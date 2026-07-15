@@ -1,0 +1,15 @@
+{
+  "name": "shit-chat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Anonymous realtime chat capsule built with Lakebed.",
+  "scripts": {
+    "dev": "lakebed dev",
+    "deploy": "lakebed deploy",
+    "db:dump": "lakebed db dump --port 3000",
+    "logs": "lakebed logs --port 3000"
+  },
+  "devDependencies": {
+    "lakebed": "0.0.29"
+  }
+}
